@@ -1,0 +1,11 @@
+body {font-family: 'Segoe UI', sans-serif; background:#f7f9fc;}
+h3 {color:#2c3e50; margin-bottom:20px;}
+.table thead {background:#34495e; color:white;}
+.table tbody tr:hover {background:#ecf0f1;}
+.btn-primary {background:#1abc9c; border-color:#16a085;}
+.btn-primary:hover {background:#16a085; border-color:#1abc9c;}
+.btn-danger {background:#e74c3c; border-color:#c0392b;}
+.btn-danger:hover {background:#c0392b; border-color:#e74c3c;}
+.alert-warning {background:#f39c12; color:white; font-weight:bold;}
+input.form-control {border-radius:0.25rem;}
+.card {border-radius:0.5rem; margin-bottom:15px;}

@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+{% block content %}
+<h3>Transactions</h3>
+
+{% if med %}
+<div class="card p-3 mb-4">
+  <h5>Transact: {{ med[1] }}</h5>
+  <form method="POST" class="row g-2">
+    <div class="col-md-3">
+      <select class="form-control" name="type" required>
+        <option value="sale">Sale</option>
+        <option value="purchase">Purchase</option>
+      </select>
+    </div>
+    <div class="col-md-3">
+      <input type="number" class="form-control" name="quantity" placeholder="Quantity" required>
+    </div>
+    <div class="col-md-3">
+      <button class="btn btn-success w-100">Add Transaction</button>
+    </div>
+    <div class="col-md-3">
+      <a class="btn btn-secondary w-100" href="{{ url_for('dashboard') }}">Back</a>
+    </div>
+  </form>
+</div>
+{% else %}
+<table class="table table-bordered table-striped shadow-sm bg-white">
+  <thead>
+    <tr>
+      <th>ID</th><th>Medicine</th><th>Type</th><th>Qty</th><th>Total</th><th>Date</th>
+    </tr>
+  </thead>
+  <tbody>
+    {% for t in transactions %}
+    <tr>
+      <td>{{ t[0] }}</td><td>{{ t[1] }}</td><td>{{ t[2] }}</td><td>{{ t[3] }}</td><td>{{ t[4] }}</td><td>{{ t[5] }}</td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+{% endif %}
+{% endblock %}

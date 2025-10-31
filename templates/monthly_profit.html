@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% block content %}
+<h3>Monthly Profit</h3>
+<div class="card p-3 mb-4 text-center">
+  <img src="data:image/png;base64,{{ plot_url }}" class="img-fluid" alt="Monthly Profit Chart">
+  <a href="{{ url_for('dashboard') }}" class="btn btn-secondary mt-3">Back to Dashboard</a>
+</div>
+{% endblock %}
