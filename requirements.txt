@@ -8,4 +8,4 @@ click
 matplotlib
 flask
 matplotlib
-sqlite3-binary
+
